@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="card">
+            <img src="ISAIAH.PNG" alt="Isaiah smiling at the camera" class="Isaiah-img" />
+            <div>
+                <h3>Kuteesakwe Isaiah Enock</h3>
+                    <p>Beginner Developer</p>
+                    <h4>Kampala, Uganda</h4>
+            </div>
+        </div>
+    </body>
+</html>
